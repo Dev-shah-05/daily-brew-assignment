@@ -1,0 +1,74 @@
+{
+  "id": "hazelnut",
+  "badge": "Customer Favourite",
+  "title": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "subtitle": "18-hour cold-steeped Arabica coffee infused with natural roasted hazelnut aroma. Zero added sugar.",
+  "price": 580,
+  "mrp": 640,
+  "currency": "₹",
+  "packInfo": "6 × 200 ml glass bottles • 150 mg caffeine / bottle • 6 kcal",
+  "themeAccent": "#8b5a2b",
+  "benefits": [
+    {
+      "title": "Natural Roasted Hazelnut",
+      "description": "Infused with natural hazelnut extract for a nutty, dessert-like aroma without syrupy sweetness."
+    },
+    {
+      "title": "Guilt-Free Energy",
+      "description": "Zero added sugar and just 6 kcal per bottle, delivering a steady 150 mg caffeine boost."
+    },
+    {
+      "title": "Barista Taste at Home",
+      "description": "Pairs effortlessly with almond, oat, or dairy milk for an instant café-grade iced hazelnut latte."
+    }
+  ],
+  "ingredients": "Filtered water, 100% roasted Arabica coffee beans (Chikmagalur), natural roasted hazelnut flavour. 100% vegan, gluten-free, zero added sugar.",
+  "howToServe": [
+    "Refrigerate at 2–6°C and serve chilled.",
+    "Pour over ice cubes in a tall glass.",
+    "Drink black for a crisp nutty finish, or top with 40 ml cold milk.",
+    "Do not heat or microwave. Refrigerate and finish within 7 days of opening."
+  ],
+  "faqs": [
+    {
+      "question": "Does the Hazelnut Cold Brew contain real nuts or sugar?",
+      "answer": "It uses natural roasted hazelnut flavouring and contains zero added sugar (about 6 kcal per 200 ml bottle)."
+    },
+    {
+      "question": "Is it sweet like flavoured café syrups?",
+      "answer": "No, it is unsweetened so you taste the roasted hazelnut aroma and smooth Arabica coffee without artificial syrupiness."
+    },
+    {
+      "question": "Can I mix it with milk or protein shakes?",
+      "answer": "Yes! It blends especially well with oat milk, almond milk, or a scoop of vanilla whey for an iced coffee shake."
+    },
+    {
+      "question": "What is the shelf life and storage rule?",
+      "answer": "Store unopened bottles at 2–6°C for up to 90 days. Once opened, consume within 7 days."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.9,
+    "totalCount": 98,
+    "items": [
+      {
+        "author": "Priya D.",
+        "city": "Delhi",
+        "rating": 5,
+        "comment": "Smells like freshly roasted hazelnuts without any sugary aftertaste. My go-to 4 PM pick-me-up."
+      },
+      {
+        "author": "Vikram R.",
+        "city": "Hyderabad",
+        "rating": 5,
+        "comment": "Mixed with cold almond milk it tastes better than most coffee chains at half the price."
+      },
+      {
+        "author": "Ananya T.",
+        "city": "Chennai",
+        "rating": 5,
+        "comment": "Packaging was leak-proof and still cold on arrival. Ordered my second 6-pack already."
+      }
+    ]
+  }
+}

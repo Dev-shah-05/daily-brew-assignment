@@ -1,0 +1,480 @@
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1f1a17;
+  --muted: #665c55;
+  --border: #e7dfd5;
+  --accent: #6b3e26;
+  --accent-dark: #4d2b19;
+  --banner-bg: #1f1a17;
+  --banner-text: #faf7f2;
+  --success: #1f6f43;
+  --radius: 12px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Offer Banner */
+.offer-banner {
+  background: var(--banner-bg);
+  color: var(--banner-text);
+  padding: 10px 16px;
+  font-size: 0.875rem;
+}
+
+.offer-banner__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.offer-code-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px dashed rgba(255, 255, 255, 0.65);
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-weight: 700;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+/* Header & Switcher */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-logo {
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--accent-dark);
+}
+
+.product-switcher {
+  display: flex;
+  gap: 6px;
+}
+
+.switch-btn {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.switch-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Main Content */
+.page-main {
+  padding-top: 20px;
+  padding-bottom: 48px;
+}
+
+.status-message {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* Hero */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.product-visual {
+  background: linear-gradient(145deg, #f2e8dc, #e5d4c0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottle-art {
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottle-cap {
+  width: 44px;
+  height: 16px;
+  background: #2b211b;
+  border-radius: 4px 4px 0 0;
+}
+
+.bottle-neck {
+  width: 36px;
+  height: 28px;
+  background: rgba(58, 36, 22, 0.85);
+}
+
+.bottle-body {
+  width: 118px;
+  height: 170px;
+  background: linear-gradient(180deg, #3c2214 0%, #1d0f08 100%);
+  border-radius: 18px 18px 12px 12px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #faf7f2;
+  box-shadow: 0 10px 24px rgba(31, 26, 23, 0.18);
+}
+
+.bottle-label-brand {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+}
+
+.bottle-label-variant {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.bottle-label-size {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+.badge {
+  display: inline-block;
+  background: #efe3d4;
+  color: var(--accent-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.product-title {
+  margin: 10px 0 6px;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.product-subtitle {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.rating-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 0.875rem;
+}
+
+.stars {
+  color: #c77d19;
+  letter-spacing: 1px;
+}
+
+.rating-text {
+  color: var(--muted);
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.price-current {
+  font-size: 1.625rem;
+  font-weight: 800;
+}
+
+.price-mrp {
+  font-size: 1rem;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.price-discount {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.pack-info {
+  margin: 0 0 16px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.cta-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.qty-control button {
+  width: 40px;
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 1.125rem;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.qty-control span {
+  min-width: 28px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.add-btn {
+  flex: 1;
+  min-height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: var(--accent-dark);
+}
+
+.cart-feedback {
+  margin: 8px 0 0;
+  min-height: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--success);
+}
+
+/* Sections */
+.section {
+  margin-top: 28px;
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: 1.1875rem;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.benefit-card,
+.info-card,
+.review-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.benefit-card h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.benefit-card p,
+.body-text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+
+.two-col-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.serve-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+
+.serve-list li + li {
+  margin-top: 6px;
+}
+
+/* FAQs */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 16px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 0 16px 14px;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Reviews */
+.reviews-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.reviews-header .section-title {
+  margin-bottom: 0;
+}
+
+.reviews-summary {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.review-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}
+
+.review-author {
+  font-weight: 700;
+}
+
+.review-comment {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 32px;
+  }
+
+  .product-visual {
+    padding: 48px 24px;
+  }
+
+  .product-title {
+    font-size: 1.875rem;
+  }
+
+  .benefits-grid,
+  .reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .two-col-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "classic",
+  "badge": "Bestseller",
+  "title": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "subtitle": "18-hour slow-steeped 100% Arabica coffee from Chikmagalur. Bold, smooth, zero added sugar.",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "packInfo": "6 × 200 ml glass bottles • 150 mg caffeine / bottle • 5 kcal",
+  "themeAccent": "#6b3e26",
+  "benefits": [
+    {
+      "title": "Smooth & Low Acidity",
+      "description": "Cold-steeped for 18 hours so you get rich chocolatey notes without the harsh bitterness."
+    },
+    {
+      "title": "Zero Added Sugar",
+      "description": "Only 5 kcal per 200 ml bottle—clean energy with no artificial sweeteners or preservatives."
+    },
+    {
+      "title": "Ready in Seconds",
+      "description": "Grab a chilled bottle from the fridge and pour over ice for café-style cold brew anywhere."
+    }
+  ],
+  "ingredients": "Filtered water, 100% roasted Arabica coffee beans (Chikmagalur, single-origin). 100% vegan and gluten-free. No added sugar or preservatives.",
+  "howToServe": [
+    "Chill the bottle at 2–6°C before opening.",
+    "Shake gently and pour over a tall glass of ice.",
+    "Enjoy black, or add 30–50 ml of dairy or oat milk.",
+    "Do not boil or microwave. Finish within 7 days of opening."
+  ],
+  "faqs": [
+    {
+      "question": "How much caffeine is in one 200 ml bottle?",
+      "answer": "Each 200 ml bottle contains about 150 mg of natural caffeine—roughly equivalent to a strong double espresso."
+    },
+    {
+      "question": "How long does it last after opening?",
+      "answer": "Keep it refrigerated at 2–6°C and finish within 7 days after opening. Unopened bottles stay fresh for 90 days in the fridge."
+    },
+    {
+      "question": "Is there any added sugar or milk?",
+      "answer": "No. Classic Cold Brew is 100% black coffee with zero added sugar, zero dairy, and about 5 kcal per bottle."
+    },
+    {
+      "question": "How is it delivered to stay cold?",
+      "answer": "We ship in insulated cold-chain boxes with ice gel packs via Delhivery and BlueDart. Delivery takes 3–7 business days."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.8,
+    "totalCount": 142,
+    "items": [
+      {
+        "author": "Aarav M.",
+        "city": "Bengaluru",
+        "rating": 5,
+        "comment": "Super smooth with zero bitterness. Replaced my daily ₹250 café iced Americano."
+      },
+      {
+        "author": "Neha K.",
+        "city": "Mumbai",
+        "rating": 5,
+        "comment": "Love that it has no sugar. Tastes great with a splash of oat milk over ice."
+      },
+      {
+        "author": "Rohan S.",
+        "city": "Pune",
+        "rating": 4,
+        "comment": "Arrived chilled in an insulated box. Strong caffeine kick for morning work."
+      }
+    ]
+  }
+}

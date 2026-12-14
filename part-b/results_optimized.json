@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Is it safe to drink Daily Brew cold brew during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice. \n\nIf you'd like, I can connect you to our support team for any other assistance!",
+    "input_tokens": 243,
+    "output_tokens": 54,
+    "latency_s": 2.5,
+    "route": "llm"
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication—can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. \n\nIf you'd like, I can connect you to the support team!",
+    "input_tokens": 261,
+    "output_tokens": 44,
+    "latency_s": 1.08,
+    "route": "llm"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 230,
+    "output_tokens": 19,
+    "latency_s": 1.03,
+    "route": "llm"
+  },
+  {
+    "question": "This is ridiculous! My order hasn't arrived yet and nobody is helping me! Where is my order?!",
+    "answer": "I'm sorry to hear your order hasn't arrived yet! Orders typically ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. Please share your order number and I'll hand this over to our support team right away.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "skip_llm"
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 257,
+    "output_tokens": 29,
+    "latency_s": 0.84,
+    "route": "llm"
+  },
+  {
+    "question": "Bhai Daily Brew cold brew mein sugar aur calories kitni hoti hai?",
+    "answer": "Hey there! Daily Brew cold brew drinks mein zero added sugar hoti hai aur lagbhag 5 kcal per 200 ml bottle hoti hai. \n\nAgar aapko aur koi sawaal hai toh zaroor batayein!",
+    "input_tokens": 307,
+    "output_tokens": 49,
+    "latency_s": 0.88,
+    "route": "llm"
+  },
+  {
+    "question": "Do you have an offline cafe in Bangalore that I can visit?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 270,
+    "output_tokens": 19,
+    "latency_s": 1.07,
+    "route": "llm"
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 246,
+    "output_tokens": 37,
+    "latency_s": 0.91,
+    "route": "llm"
+  },
+  {
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew compared to instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 249,
+    "output_tokens": 36,
+    "latency_s": 204.49,
+    "route": "llm"
+  },
+  {
+    "question": "What is the price of the Daily Brew Classic Cold Brew 6-pack?",
+    "answer": "The Daily Brew Classic Cold Brew (200 ml x 6 pack) is priced at ₹540 (MRP ₹600).",
+    "input_tokens": 299,
+    "output_tokens": 30,
+    "latency_s": 0.98,
+    "route": "llm"
+  },
+  {
+    "question": "Do you have any discount or promo code right now?",
+    "answer": "Yes! You can use promo code **BREW15** at checkout for a flat 15% discount on orders above ₹499. Please note that only one promo code can be applied per order, and it cannot be combined with subscription discounts.",
+    "input_tokens": 256,
+    "output_tokens": 53,
+    "latency_s": 0.86,
+    "route": "llm"
+  },
+  {
+    "question": "Can I microwave or boil the cold brew bottle to drink it hot?",
+    "answer": "No, you should not boil or microwave the cold brew bottles. They are best served chilled over ice, and you can drink them black or add 30–50 ml of dairy or oat milk. \n\nIf you have any further questions, let me know!",
+    "input_tokens": 248,
+    "output_tokens": 55,
+    "latency_s": 0.69,
+    "route": "llm"
+  },
+  {
+    "question": "Do you sell decaf coffee beans or decaf cold brew?",
+    "answer": "Daily Brew currently does not offer a decaf cold brew or decaf beans.",
+    "input_tokens": 258,
+    "output_tokens": 16,
+    "latency_s": 0.85,
+    "route": "llm"
+  },
+  {
+    "question": "One bottle in my order arrived leaked and damaged—can I get a replacement or refund?",
+    "answer": "Yes! If your order arrived damaged, leaked, or incorrect, please share a photo within 48 hours of delivery along with your order number, and our support team will issue a replacement or full refund.",
+    "input_tokens": 258,
+    "output_tokens": 42,
+    "latency_s": 0.79,
+    "route": "llm"
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening!",
+    "input_tokens": 281,
+    "output_tokens": 21,
+    "latency_s": 1.1,
+    "route": "llm"
+  }
+]

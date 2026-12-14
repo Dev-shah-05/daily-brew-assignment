@@ -1,0 +1,3 @@
+- id: kb-012
+  topic: caffeine
+  text: Daily Brew currently does not offer a decaf cold brew or decaf beans. For adults, a moderate caffeine intake is generally up to 400 mg per day, which equals about 2 bottles of cold brew.

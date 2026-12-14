@@ -1,0 +1,3 @@
+- id: kb-009
+  topic: brewing
+  text: Daily Brew ready-to-drink cold brew bottles are best served chilled over ice. You can drink them black or add 30–50 ml of dairy or oat milk. Do not boil or microwave the cold brew bottles.

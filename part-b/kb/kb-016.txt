@@ -1,0 +1,3 @@
+- id: kb-016
+  topic: products
+  text: All Daily Brew cold brew drinks are 100% vegan, gluten-free, and contain zero added sugar (about 5 kcal per 200 ml bottle). They are made with only roasted Arabica coffee and filtered water (plus natural flavour in flavoured variants).

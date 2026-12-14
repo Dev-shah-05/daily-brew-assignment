@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew — Product Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Date-gated offer banner (populated from config/offer-config.json) -->
+  <div id="offer-banner" class="offer-banner" hidden role="region" aria-label="Promotional offer">
+    <div class="offer-banner__inner">
+      <span id="offer-text"></span>
+      <button id="copy-code-btn" class="offer-code-btn" type="button" aria-label="Copy promo code">
+        <span id="offer-code"></span>
+      </button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <span class="brand-logo">Daily Brew</span>
+      <nav class="product-switcher" aria-label="Switch product">
+        <button class="switch-btn" type="button" data-product="classic">Classic</button>
+        <button class="switch-btn" type="button" data-product="hazelnut">Hazelnut</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <p id="status-message" class="status-message" hidden></p>
+
+    <div id="product-content" hidden>
+      <!-- Hero: Visual + Core Purchase Block -->
+      <section class="hero-grid" aria-labelledby="product-title">
+        <div class="product-visual" id="product-visual">
+          <div class="bottle-art" aria-hidden="true">
+            <div class="bottle-cap"></div>
+            <div class="bottle-neck"></div>
+            <div class="bottle-body">
+              <span class="bottle-label-brand">DAILY BREW</span>
+              <span id="bottle-label-variant" class="bottle-label-variant"></span>
+              <span class="bottle-label-size">200 ml × 6</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-summary">
+          <span id="product-badge" class="badge"></span>
+          <h1 id="product-title" class="product-title"></h1>
+          <p id="product-subtitle" class="product-subtitle"></p>
+
+          <div class="rating-inline">
+            <span id="hero-stars" class="stars" aria-hidden="true"></span>
+            <span id="hero-rating-text" class="rating-text"></span>
+          </div>
+
+          <div class="price-row">
+            <span id="product-price" class="price-current"></span>
+            <span id="product-mrp" class="price-mrp"></span>
+            <span id="product-discount" class="price-discount"></span>
+          </div>
+
+          <p id="product-pack-info" class="pack-info"></p>
+
+          <div class="cta-row">
+            <div class="qty-control" aria-label="Quantity">
+              <button id="qty-minus" type="button" aria-label="Decrease quantity">−</button>
+              <span id="qty-value">1</span>
+              <button id="qty-plus" type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <button id="add-to-cart-btn" class="add-btn" type="button">Add to Cart</button>
+          </div>
+          <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- 3 Benefits -->
+      <section class="section" aria-labelledby="benefits-heading">
+        <h2 id="benefits-heading" class="section-title">Why You'll Love It</h2>
+        <div id="benefits-list" class="benefits-grid"></div>
+      </section>
+
+      <!-- Ingredients & How to Serve -->
+      <section class="section two-col-cards">
+        <article class="info-card" aria-labelledby="ingredients-heading">
+          <h2 id="ingredients-heading" class="section-title">Ingredients</h2>
+          <p id="ingredients-text" class="body-text"></p>
+        </article>
+
+        <article class="info-card" aria-labelledby="serve-heading">
+          <h2 id="serve-heading" class="section-title">How to Serve</h2>
+          <ol id="serve-list" class="serve-list"></ol>
+        </article>
+      </section>
+
+      <!-- 4 FAQs -->
+      <section class="section" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+        <div id="faq-list" class="faq-list"></div>
+      </section>
+
+      <!-- Reviews Block -->
+      <section class="section" aria-labelledby="reviews-heading">
+        <div class="reviews-header">
+          <h2 id="reviews-heading" class="section-title">Customer Reviews</h2>
+          <p id="reviews-summary" class="reviews-summary"></p>
+        </div>
+        <div id="reviews-list" class="reviews-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
